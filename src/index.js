@@ -68,7 +68,8 @@ const defaultOrigins = [
   'https://www.tanurugs.com',
   'https://admin.tanurugs.com',
   'https://moral-indigo-pelican-33.hostingersite.com',
-  'https://api.tanurugs.com'
+  'https://api.tanurugs.com',
+  'https://tanurugnew.store'
 ];
 
 const normalizeOrigin = value => {
