@@ -71,6 +71,7 @@ const defaultOrigins = [
   'https://api.tanurugs.com',
   'https://tanurugnew.store',
   'https://basic-darkgray-woodcock-69.hostingersite.com',
+  'https://wise-blue-armadillo-03.hostingersite.com'
 ];
 
 const normalizeOrigin = value => {
